@@ -1,3 +1,4 @@
+![Khamsat Requests Bot](./og.jpg)
 # Khamsat Requests Bot
 
 A Cloudflare Worker project for a Khamsat requests bot, built with TypeScript and Hono.
