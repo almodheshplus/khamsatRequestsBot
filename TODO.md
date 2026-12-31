@@ -1,0 +1,2 @@
+1. change `sendChatAction` way and capture the status when sending messages ( enhnce network, and avoid using additional `CPU Time` )
+2. enhance user experience ( add webapp for the bot, so users can manage their account e.g. sunscription renew, change subscription, change prefared notifications and so on... )

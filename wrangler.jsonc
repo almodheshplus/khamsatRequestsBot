@@ -1,0 +1,36 @@
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"name": "khamsat-requests",
+	"main": "src/index.ts",
+	"compatibility_date": "2025-12-02",
+	// "compatibility_flags": [
+	//   "nodejs_compat"
+	// ],
+	"vars": {
+		"BOT_API_TOKEN": "bot123456:ABC-DEF1234ghIkl-zyx57W2v1u123ew11" // Put tou Telegram Bot API here
+	},
+	"triggers": {
+		"crons": [
+			// this some how is not working probably
+    	// i am using https://console.cron-job.org/ instead
+			// "* * * * *", // every minute
+			// "30 3 * * 1" // once every week
+		]
+	},
+	"kv_namespaces": [
+		{
+			"binding": "KV_DB",
+			"id": "#######################", // Put you KV Database `id` here
+      "remote": false
+		}
+	],
+  "observability": {
+    "logs": {
+      "enabled": true,
+      "head_sampling_rate": 1,
+      "invocation_logs": true,
+      "persist": true
+    }
+  }
+
+}
